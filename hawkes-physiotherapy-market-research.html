@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Hawkes Physiotherapy - Market Research &amp; Audit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,700;1,800&family=Barlow+Semi+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+  /* Hawkes Physiotherapy brand: navy #252B4C, raspberry #C04365 (text-safe #B23A5C),
+     orange #FFAC4C, pitch green #359B7C, blue-grey #E6ECFA. Condensed italic capitals
+     for headlines, as on the clinic's YouTube thumbnails; pill buttons. */
+  :root{
+    --bg:#f7f8fc; --panel:#ffffff; --panel-2:#eef1f9; --line:#d3daea;
+    --accent:#b23a5c; --cta:#c04365; --navy:#252b4c; --ink:#1b2040; --ink-dim:#3a4166; --ink-faint:#535a75;
+    --bad:#c5cde0; --high:#fff1df; --high-ink:#a84e00; --energy:#ffac4c; --pitch:#359b7c;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:linear-gradient(180deg,#f7f8fc 0%,#e6ecfa 100%);color:var(--ink);font-family:'Inter',Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3,h4{font-family:'Barlow Condensed','Inter',Arial,sans-serif;font-weight:700;font-style:italic;text-transform:uppercase;letter-spacing:-0.005em;margin:0;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
+  a{color:inherit;}
+  ::selection{background:var(--cta);color:#fff;}
+
+  /* TOP BAR */
+  .topbar{background:var(--navy);color:#fff;}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;}
+  .brand{display:flex;align-items:center;gap:14px;}
+  .brand img{height:34px;width:auto;display:block;}
+  .brand .logo-chip{background:#fff;border-radius:12px;padding:6px 10px;}
+  .nav .tag{font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:600;font-size:12.5px;color:rgba(255,255,255,0.8);letter-spacing:0.08em;text-transform:uppercase;}
+  .prepared-for{display:flex;flex-wrap:wrap;gap:28px;padding:12px 0 16px;border-top:1px solid rgba(255,255,255,0.15);font-size:12.5px;color:rgba(255,255,255,0.88);}
+  .prepared-for span{color:var(--energy);text-transform:uppercase;letter-spacing:0.1em;font-size:10px;font-weight:700;display:block;margin-bottom:2px;}
+
+  /* TABS */
+  .tabs{display:flex;gap:4px;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;padding:10px 28px;}
+  .tab-btn{flex:none;background:transparent;border:none;border-radius:999px;color:var(--ink-dim);font-family:'Barlow Semi Condensed',Arial,sans-serif;font-size:13.5px;font-weight:700;letter-spacing:0.04em;padding:10px 18px;cursor:pointer;white-space:nowrap;}
+  .tab-btn:hover{background:rgba(178,58,92,0.08);color:var(--ink);}
+  .tab-btn.active{color:#fff;background:var(--cta);}
+  .tab-btn.tab-hiz.active{background:var(--navy);}
+
+  .page{display:none;}
+  .page.active{display:block;}
+
+  /* HERO */
+  .hero{padding:64px 0 48px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-family:'Barlow Semi Condensed',Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:0.16em;color:var(--high-ink);margin-bottom:16px;text-transform:uppercase;}
+  .hero h1{font-size:clamp(44px,7vw,80px);line-height:0.92;max-width:820px;}
+  .hero h1 em{color:var(--accent);}
+  .hero p.lede{max-width:640px;margin-top:22px;font-size:16.5px;color:var(--ink-dim);}
+  .stat-bar{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);}
+  .stat{padding:22px 20px 6px 0;border-right:1px solid var(--line);}
+  .stat:last-child{border-right:none;}
+  .stat .num{font-family:'Barlow Condensed';font-weight:800;font-style:italic;font-size:clamp(34px,4vw,48px);color:var(--accent);line-height:1;}
+  .stat .label{font-size:12.5px;font-weight:600;color:var(--ink);margin-top:6px;}
+  .stat .foot{font-size:11px;color:var(--ink-faint);margin-top:6px;}
+
+  section{padding:64px 0;border-bottom:1px solid var(--line);}
+  section:last-child{border-bottom:none;}
+  .sec-head{margin-bottom:36px;}
+  .sec-head h2{font-size:clamp(30px,4vw,44px);max-width:760px;line-height:0.98;}
+  .sec-head p{font-size:14.5px;color:var(--ink-dim);max-width:680px;margin-top:12px;}
+  .sec-head .eyebrow{margin-bottom:12px;}
+
+  .findings{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .finding{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;}
+  .finding .who{font-size:11px;letter-spacing:0.12em;color:var(--high-ink);text-transform:uppercase;font-weight:700;margin-bottom:10px;}
+  .finding .stat-chip{display:inline-block;background:var(--navy);color:var(--energy);font-weight:700;font-size:12px;border-radius:999px;padding:4px 12px;margin-bottom:12px;}
+  .finding h3{font-size:24px;line-height:1;margin-bottom:10px;}
+  .finding p{font-size:14px;color:var(--ink-dim);margin:0;}
+
+  .bar-row{display:grid;grid-template-columns:240px 1fr 64px;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);}
+  .bar-row .name{font-size:13px;color:var(--ink-dim);display:flex;flex-wrap:wrap;column-gap:7px;align-items:baseline;}
+  .gmap-link{font-size:10.5px;color:var(--ink-faint);text-decoration:none;white-space:nowrap;}
+  .gmap-link:hover{color:var(--accent);}
+  .bar-row.hi .name{color:var(--ink);font-weight:700;}
+  .bar-track{background:var(--panel-2);height:18px;border-radius:999px;overflow:hidden;}
+  .bar-fill{height:100%;background:var(--bad);border-radius:999px;}
+  .bar-row.hi .bar-fill{background:var(--cta);}
+  .bar-row .val{font-size:13px;color:var(--ink-dim);text-align:right;font-variant-numeric:tabular-nums;}
+  .bar-row.hi .val{color:var(--accent);font-weight:700;}
+  .chart-note{font-size:12px;color:var(--ink-faint);margin-top:16px;max-width:700px;}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;}
+  .split-col{text-align:center;}
+  .split-col .plat{font-size:11px;letter-spacing:0.1em;color:var(--ink-faint);text-transform:uppercase;font-weight:700;margin-bottom:12px;}
+  .split-bar-wrap{height:200px;display:flex;align-items:flex-end;justify-content:center;background:var(--panel);border:1px solid var(--line);border-radius:20px;}
+  .split-bar{width:58px;background:var(--bad);border-radius:12px 12px 0 0;}
+  .split-col.hi .split-bar{background:var(--cta);}
+  .split-col .num{font-family:'Barlow Condensed';font-weight:800;font-style:italic;font-size:38px;margin-top:12px;}
+  .split-col.hi .num{color:var(--accent);}
+  .split-col .cap{font-size:12px;color:var(--ink-dim);margin-top:4px;}
+
+  table.data{width:100%;border-collapse:collapse;margin-top:24px;font-size:13.5px;background:var(--panel);border-radius:16px;overflow:hidden;}
+  table.data th{text-align:left;font-size:10.5px;letter-spacing:0.08em;color:var(--ink-faint);text-transform:uppercase;font-weight:700;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--panel-2);}
+  table.data td{padding:11px 12px;border-bottom:1px solid var(--line);color:var(--ink-dim);vertical-align:top;}
+  table.data tr.self td{color:var(--ink);font-weight:700;}
+  table.data tr.self td:first-child{color:var(--accent);}
+
+  .pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .pack-card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;}
+  .pack-card .status{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:10px;}
+  .pack-card .status.good{background:rgba(53,155,124,0.15);color:#22654f;}
+  .pack-card .status.gap{background:rgba(201,69,47,0.12);color:#a3321f;}
+  .pack-card .kw{font-size:11px;letter-spacing:0.08em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:8px;}
+  .pack-card .headline{font-size:17px;font-weight:700;margin-bottom:10px;line-height:1.25;}
+  .pack-card ol{margin:0;padding-left:18px;font-size:13px;color:var(--ink-dim);}
+  .pack-card ol li.self{color:var(--ink);font-weight:700;}
+  .pack-card .miss{font-size:13px;color:var(--ink-dim);margin:0;}
+
+  .profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .profile{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:24px;}
+  .profile .pname{font-size:11.5px;letter-spacing:0.08em;color:var(--ink-faint);text-transform:uppercase;font-weight:700;}
+  .profile .pscore{font-family:'Barlow Condensed';font-weight:800;font-style:italic;font-size:48px;margin:6px 0 0;color:var(--accent);line-height:1;}
+  .profile .pscore small{font-size:16px;color:var(--ink-faint);}
+  .profile .prating{font-size:12.5px;color:var(--ink-dim);margin-bottom:14px;}
+  .profile h4{font-family:'Barlow Semi Condensed';font-style:normal;font-size:11.5px;letter-spacing:0.08em;color:var(--ink-faint);margin:14px 0 6px;}
+  .profile ul{margin:0;padding-left:15px;font-size:12.5px;color:var(--ink-dim);}
+  .profile.self{border:2px solid var(--cta);}
+
+  .donut-row{display:flex;gap:40px;align-items:center;flex-wrap:wrap;}
+  .donut-wrap{position:relative;width:168px;height:168px;}
+  .donut{width:168px;height:168px;border-radius:50%;position:relative;background:conic-gradient(var(--cta) 0 7.7%, var(--high-ink) 7.7% 53.9%, var(--bad) 53.9% 100%);}
+  .donut::after{content:'';position:absolute;inset:22px;border-radius:50%;background:var(--bg);}
+  .donut-label{position:absolute;inset:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+  .donut-label .n{font-family:'Barlow Condensed';font-weight:800;font-size:38px;line-height:1;}
+  .donut-label .t{font-size:10px;color:var(--ink-faint);letter-spacing:0.05em;text-transform:uppercase;}
+  .legend{display:flex;flex-direction:column;gap:12px;font-size:14px;}
+  .legend .li{display:flex;align-items:center;gap:10px;}
+  .legend .dot{width:12px;height:12px;border-radius:50%;}
+  .legend .dot.critical{background:var(--cta);}
+  .legend .dot.high{background:var(--high-ink);}
+  .legend .dot.medium{background:var(--bad);}
+  .legend .lbl{color:var(--ink);font-weight:700;min-width:150px;}
+  .legend .cnt{color:var(--ink-dim);}
+
+  .tile-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  .tile{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;}
+  .tile .tl{font-size:10.5px;letter-spacing:0.05em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:6px;}
+  .tile .tv{font-family:'Barlow Condensed';font-size:24px;font-weight:700;color:var(--ink);}
+
+  details.acc{border:1px solid var(--line);border-radius:16px;background:var(--panel);margin-bottom:10px;}
+  details.acc summary{cursor:pointer;list-style:none;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:14px;gap:16px;}
+  details.acc summary::-webkit-details-marker{display:none;}
+  details.acc summary .plus{color:var(--accent);font-size:22px;font-weight:400;}
+  details.acc[open] summary .plus{transform:rotate(45deg);display:inline-block;}
+  details.acc .acc-body{padding:0 20px 18px;}
+  .fa-item{padding:13px 0;border-top:1px solid var(--line);}
+  .fa-item:first-child{border-top:none;padding-top:2px;}
+  .fa-item .f-title{font-weight:700;color:var(--ink);font-size:14px;margin-bottom:6px;}
+  .fa-item .f-ev,.fa-item .f-rec{font-size:13px;color:var(--ink-dim);margin-bottom:4px;}
+  .fa-item .f-ev b,.fa-item .f-rec b{color:var(--high-ink);font-weight:700;text-transform:uppercase;font-size:10px;letter-spacing:0.06em;margin-right:6px;}
+  .fa-flat{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:6px 22px;}
+  .fa-flat .fa-item:first-child{padding-top:13px;}
+
+  .pri{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:0.04em;padding:4px 11px;border-radius:999px;text-transform:uppercase;white-space:nowrap;}
+  .pri.critical{background:var(--cta);color:#fff;}
+  .pri.high{background:var(--high);color:var(--high-ink);}
+  .pri.medium{background:var(--panel-2);color:var(--ink-dim);}
+  .issue-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);}
+  .issue-row .it{font-size:13.5px;color:var(--ink);}
+  .audit-sub{font-family:'Barlow Condensed';font-size:22px;font-weight:700;font-style:italic;text-transform:uppercase;margin:30px 0 12px;color:var(--ink);}
+
+  .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .tl-stage{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;}
+  .tl-stage h5{font-family:'Barlow Semi Condensed';font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px;}
+  .tl-stage ul{margin:0;padding-left:16px;font-size:13px;color:var(--ink-dim);}
+  .tl-stage ul li{padding:3px 0;}
+  .fix ul{font-size:15px;color:var(--ink-dim);padding-left:20px;max-width:700px;}
+  .fix ul li{padding:5px 0;}
+
+  .scope-note{font-size:13px;color:var(--ink-dim);max-width:720px;margin:24px auto 36px;text-align:center;border:1px dashed var(--line);border-radius:16px;padding:14px 20px;background:var(--panel);}
+  .toggle-wrap{display:flex;justify-content:center;margin-bottom:30px;}
+  .billing-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:#fff;padding:4px;}
+  .bt{background:transparent;border:none;border-radius:999px;color:var(--ink-dim);font-family:'Barlow Semi Condensed';font-weight:700;font-size:13.5px;padding:10px 20px;cursor:pointer;}
+  .bt.active{background:var(--cta);color:#fff;}
+  .bt .save-tag{margin-left:6px;font-size:11px;}
+  .pkg-grid{display:grid;grid-template-columns:minmax(0,560px);justify-content:center;}
+  .pkg-card{border:2px solid var(--cta);background:var(--panel);border-radius:24px;padding:30px 28px;position:relative;}
+  .pkg-tag{position:absolute;top:-13px;left:26px;background:var(--cta);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;}
+  .pkg-name{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-faint);font-weight:700;margin-bottom:6px;}
+  .pkg-title{font-family:'Barlow Condensed';font-weight:700;font-style:italic;text-transform:uppercase;font-size:28px;line-height:1;margin-bottom:8px;}
+  .pkg-desc{font-size:13.5px;color:var(--ink-dim);margin-bottom:18px;}
+  .pkg-price-row{padding:13px 0;}
+  .pkg-price-row + .pkg-price-row{border-top:1px solid var(--line);}
+  .pkg-price-label{font-size:10.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px;}
+  .pkg-price-value{font-family:'Barlow Condensed';font-weight:800;font-size:40px;color:var(--ink);line-height:1;}
+  .pkg-price-value.accent{color:var(--accent);}
+  .pkg-price-value small{font-size:15px;color:var(--ink-faint);}
+  .pkg-price-note{font-size:11.5px;color:var(--ink-faint);margin-top:6px;}
+  .pkg-group{font-size:10.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--high-ink);font-weight:700;margin:16px 0 8px;}
+  .pkg-check{list-style:none;margin:0;padding:0;font-size:13px;color:var(--ink-dim);}
+  .pkg-check li{padding:4px 0 4px 22px;position:relative;}
+  .pkg-check li::before{content:'✓';position:absolute;left:0;color:var(--pitch);font-weight:700;}
+  .pkg-btn{margin-top:22px;}
+  .pkg-btn a,.cta .btn{display:block;text-align:center;background:var(--cta);color:#fff;font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;padding:14px;border-radius:999px;text-decoration:none;}
+  [data-mode="monthly"] .qtr-only{display:none;}
+  [data-mode="quarterly"] .mo-only{display:none;}
+
+  .cta{padding:72px 0 56px;text-align:center;background:var(--navy);color:#fff;}
+  .cta .flourish{font-family:'Permanent Marker',cursive;font-size:30px;color:var(--energy);}
+  .cta h2{font-size:clamp(34px,5vw,56px);margin-top:6px;}
+  .cta .btn{display:inline-block;margin-top:26px;padding:15px 34px;}
+  footer.meta{padding:22px 0 0;font-size:11.5px;color:rgba(255,255,255,0.72);max-width:780px;margin:0 auto;text-align:left;}
+
+  .note-box{border-left:4px solid var(--energy);background:var(--high);border-radius:12px;padding:12px 16px;font-size:13px;color:var(--ink);margin-bottom:28px;}
+
+  /* EXECUTIVE SUMMARY */
+  #summary .hz-header{background:var(--navy);padding:24px 0;}
+  #summary .hz-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
+  .hz-brand-row{display:flex;align-items:center;gap:14px;}
+  .hz-brand-row img{height:34px;width:auto;}
+  .hz-brand-row .x{color:rgba(255,255,255,0.6);font-size:20px;}
+  .hz-doc-tag{font-family:'Barlow Semi Condensed';font-weight:600;font-size:12.5px;letter-spacing:0.08em;color:rgba(255,255,255,0.85);text-transform:uppercase;}
+  .hz-feature{border-radius:24px;background:linear-gradient(135deg,#252b4c 0%,#1b2040 60%,#161a33 100%);color:#fff;padding:48px 40px;position:relative;overflow:hidden;}
+  .hz-feature::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-55deg,rgba(255,255,255,0.05) 0 14px,transparent 14px 34px);}
+  .hz-feature > *{position:relative;}
+  .hz-feature .flourish{font-family:'Permanent Marker',cursive;font-size:30px;color:var(--energy);}
+  .hz-feature h3{font-size:clamp(30px,4vw,44px);margin-top:8px;}
+  .hz-feature p{color:rgba(255,255,255,0.82);max-width:620px;}
+  .hz-price-row{display:flex;gap:40px;flex-wrap:wrap;margin-top:20px;}
+  .hz-price-tag{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.65);font-weight:700;}
+  .hz-price{font-family:'Barlow Condensed';font-weight:800;font-size:44px;color:var(--energy);}
+  .hz-price small{font-size:16px;color:rgba(255,255,255,0.7);}
+  .path{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .path-step{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;}
+  .path-step .no{font-family:'Barlow Semi Condensed';font-weight:700;font-size:12px;letter-spacing:0.1em;color:var(--accent);}
+  .path-step h5{font-family:'Barlow Condensed';font-size:22px;font-style:italic;text-transform:uppercase;margin:6px 0 6px;}
+  .path-step p{font-size:13px;color:var(--ink-dim);margin:0;}
+  .hz-foot{font-size:11px;color:var(--ink-faint);padding:26px 0 44px;max-width:780px;}
+
+  @media (max-width:760px){
+    .stat-bar{grid-template-columns:1fr 1fr;}
+    .stat{border-right:none;border-bottom:1px solid var(--line);padding-bottom:16px;}
+    .findings,.pack-grid,.tile-grid,.profiles,.timeline,.path,.split{grid-template-columns:1fr;}
+    .bar-row{grid-template-columns:120px 1fr 48px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <img src="https://hawkes-physiotherapy.hizmedia.com/hizmedia-assets/hizmedia-logo.png" alt="Hizmedia" style="filter:brightness(0) invert(1);height:28px">
+        <span class="logo-chip"><img src="https://hawkes-physiotherapy.hizmedia.com/hawkes/logo.png" alt="Hawkes Physiotherapy" style="height:30px"></span>
+      </div>
+      <div class="tag">Market Research &amp; Audit · Hawkes Physiotherapy · Dec 2026</div>
+    </div>
+    <div class="prepared-for">
+      <div><span>Prepared for</span>Mathew Hawkes, Clinical Director, Hawkes Physiotherapy</div>
+      <div><span>Scope</span>SEO audit, reputation, website, CMS &amp; YouTube</div>
+      <div><span>Date</span>December 2026</div>
+    </div>
+  </div>
+</div>
+
+<nav class="tabs" aria-label="Report sections">
+  <button class="tab-btn active" data-tab="overview">Overview</button>
+  <button class="tab-btn" data-tab="reputation">Reputation &amp; Rankings</button>
+  <button class="tab-btn" data-tab="audit">Site Audit</button>
+  <button class="tab-btn" data-tab="roadmap">Local SEO &amp; Roadmap</button>
+  <button class="tab-btn" data-tab="platform">Your Platform</button>
+  <button class="tab-btn" data-tab="next">Next Steps</button>
+  <button class="tab-btn tab-hiz" data-tab="summary">Executive Summary</button>
+</nav>
+
+<!-- ============ OVERVIEW ============ -->
+<div class="page active" id="overview">
+  <div class="hero"><div class="wrap">
+    <div class="eyebrow">The opportunity · Talke, Stoke-on-Trent &amp; Newcastle-under-Lyme</div>
+    <h1>Your market, mapped before we spend <em>a pound.</em></h1>
+    <p class="lede">Before writing a proposal, we crawled hawkesphysiotherapy.co.uk the way Google reads it, timed it, followed the booking journey end to end, pulled both of your YouTube channels, and looked at the Stoke-on-Trent clinics patients compare you with. Here's exactly where you stand, and where the fastest wins are.</p>
+    <div class="stat-bar">
+      <div class="stat"><div class="num">847</div><div class="label">URLs in your sitemap</div><div class="foot">61 pages read in full, as Google reads them</div></div>
+      <div class="stat"><div class="num">394</div><div class="label">Exercise videos</div><div class="foot">A library most clinics would envy</div></div>
+      <div class="stat"><div class="num">0</div><div class="label">Ways to book online</div><div class="foot">Phone, text, email, social media or a form</div></div>
+      <div class="stat"><div class="num">22 mo</div><div class="label">Since the last blog post</div><div class="foot">28 January 2025, while the videos kept coming</div></div>
+    </div>
+  </div></div>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Four findings that shape the whole plan</div><h2>Patients rate you highly. The website makes them work to book.</h2></div>
+    <div class="findings">
+      <div class="finding"><div class="who">Patient journey</div><span class="stat-chip">0 online bookings</span><h3>Every appointment starts with a phone call or a form.</h3><p>"The easiest way to book an appointment is over the phone." After hours, patients wait.</p></div>
+      <div class="finding"><div class="who">Content &amp; YouTube</div><span class="stat-chip">20 of 32 posts</span><h3>Your videos reach YouTube. They barely reach your website.</h3><p>Video posts are an embed and one or two sentences, and the blog stopped in January 2025.</p></div>
+      <div class="finding"><div class="who">Speed &amp; structure</div><span class="stat-chip">Up to 14.1s</span><h3>Some pages take 14 seconds to start loading.</h3><p>48 stylesheets and 28 scripts on the homepage, and Google gets no local business data.</p></div>
+      <div class="finding"><div class="who">Reputation</div><span class="stat-chip">#1 of 3</span><h3>Rated top in Stoke. Your site shows 7-year-old reviews.</h3><p>ThreeBestRated lists you first; your homepage widget only shows reviews from seven years ago.</p></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ REPUTATION ============ -->
+<div class="page" id="reputation">
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">The review picture</div><h2>You're already near the top of the table.</h2></div>
+    <div class="bar-row"><div class="name">Newcastle Physio Clinic <a class="gmap-link" href="https://www.newcastlephysioclinic.com/testimonials/">View live ↗</a></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">200+</div></div>
+    <div class="bar-row"><div class="name">Happy Bod Sports Massage, Kidsgrove <a class="gmap-link" href="https://www.fresha.com/lp/en/tt/sports-massages/in/gb-stoke-on-trent/kidsgrove">View live ↗</a></div><div class="bar-track"><div class="bar-fill" style="width:72.5%"></div></div><div class="val">145</div></div>
+    <div class="bar-row hi"><div class="name">Hawkes Physiotherapy, Talke (you) <a class="gmap-link" href="https://maps.google.com/?cid=11227444953368533642">View live ↗</a></div><div class="bar-track"><div class="bar-fill" style="width:65.5%"></div></div><div class="val">131</div></div>
+    <div class="bar-row hi"><div class="name">Hawkes Physiotherapy, Stoke clinic (you)</div><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div><div class="val">76</div></div>
+    <div class="bar-row"><div class="name">Primus Physio <a class="gmap-link" href="https://www.primusphysio.co.uk/testimonials.html">View live ↗</a></div><div class="bar-track"><div class="bar-fill" style="width:23%"></div></div><div class="val">46</div></div>
+    <div class="bar-row"><div class="name">iQ Therapies, Alsager</div><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><div class="val">3</div></div>
+    <p class="chart-note">Live Google review counts could not be pulled in this review, so each bar comes from the best public source we found (December 2026): Newcastle Physio Clinic and Primus Physio quote their own Google totals; Happy Bod's count is on Fresha; iQ Therapies' on WhatClinic. Your figures are directory snapshots of your Google listings: 131 at 5.0 for Talke (MedConnect, about 15 months old) and 76 at 5.0 for the Stoke clinic (GetFitPages). Your homepage widget shows 4.9. All counts to confirm on Google before sending.</p>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Where the reputation actually is</div><h2>Two strong Google listings. A homepage stuck seven years back.</h2></div>
+    <div class="split">
+      <div class="split-col"><div class="plat">Reviews shown on your homepage</div><div class="split-bar-wrap"><div class="split-bar" style="height:14px"></div></div><div class="num">9</div><div class="cap">Every one dated "7 years ago", one naming your old practice, Sub-4</div></div>
+      <div class="split-col hi"><div class="plat">Reviews across your two Google listings</div><div class="split-bar-wrap"><div class="split-bar" style="height:190px"></div></div><div class="num">207</div><div class="cap">131 for Talke and 76 for Stoke, both 5.0 in directory snapshots, to confirm live</div></div>
+    </div>
+    <table class="data">
+      <thead><tr><th>Platform</th><th>Reviews</th><th>Rating</th></tr></thead>
+      <tbody>
+        <tr class="self"><td>Google: Hawkes Physiotherapy (Talke)</td><td>131 (MedConnect snapshot)</td><td>4.9 on your widget · 5.0 in snapshot</td></tr>
+        <tr class="self"><td>Google: Hawkes Physiotherapy - Stoke clinic</td><td>76 (GetFitPages snapshot)</td><td>5.0</td></tr>
+        <tr><td>ThreeBestRated: Physiotherapists in Stoke on Trent</td><td>Listed #1 of 3</td><td>4.8 score</td></tr>
+        <tr><td>Yelp (claimed)</td><td>0</td><td>-</td></tr>
+        <tr><td>Bupa Finder (Physiotherapy 80011376)</td><td>Listing, no reviews shown</td><td>-</td></tr>
+      </tbody>
+    </table>
+    <p class="chart-note">Details drift across directories: Arthritis Action lists an initial assessment at £40 (your site says £45); Bupa mentions weekend availability; your contact page writes the mobile as "078661 95914".</p>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Search positions, one-time snapshot</div><h2>Where you actually show up right now.</h2></div>
+    <div class="pack-grid">
+      <div class="pack-card"><span class="status good">Found</span><div class="kw">Branded · "Hawkes Physiotherapy"</div><div class="headline">Your site shows, among the directories</div><ol><li class="self">hawkesphysiotherapy.co.uk</li><li>Arthritis Action, Yelp, Yell, Cylex and Bupa listings</li></ol></div>
+      <div class="pack-card"><span class="status good">Directory win</span><div class="kw">"Best physiotherapists Stoke on Trent"</div><div class="headline">#1 on ThreeBestRated</div><ol><li class="self">Hawkes Physiotherapy (4.8)</li><li>Browns Physiotherapy (4.7)</li><li>Lakeside Physiotherapy Clinic (4.6)</li></ol></div>
+      <div class="pack-card"><span class="status gap">Site not found</span><div class="kw">"Private physio Stoke-on-Trent"</div><div class="headline">You appear through CSP and Arthritis Action, not your own site</div><p class="miss">WhatClinic, Fresha and Doctify pages lead, naming True Physio Stoke, Freedom Physio, Optimal Rehab and 1st Contact Physiotherapy.</p></div>
+      <div class="pack-card"><span class="status gap">Not found</span><div class="kw">"Sports massage Newcastle-under-Lyme / Kidsgrove"</div><div class="headline">Talke is next door. You aren't in the list.</div><p class="miss">Fresha listings fill the results (Happy Bod at Kidsgrove Sports Centre, 145 reviews). You have no pages for Kidsgrove, Newcastle-under-Lyme or Alsager.</p></div>
+    </div>
+    <p class="chart-note">Snapshot taken with web searches in December 2026, not continuous rank tracking.</p>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">We graded three online presences</div><h2>You lead on reputation. Browns leads on booking.</h2></div>
+    <div class="profiles">
+      <div class="profile self"><div class="pname">Hawkes Physiotherapy</div><div class="pscore">3<small>/5</small></div><div class="prating">4.9★ on your widget · 2 Google listings</div><h4>Rank well</h4><ul><li>#1 of 3 Stoke physios on ThreeBestRated</li><li>Prices published for every service</li><li>394 exercise videos and 7.1k YouTube subscribers</li></ul><h4>Needs work</h4><ul><li>No online booking</li><li>Reviews on the site are 7 years old</li><li>No local business schema</li></ul></div>
+      <div class="profile"><div class="pname">Browns Physiotherapy</div><div class="pscore">4<small>/5</small></div><div class="prating">4.7 ThreeBestRated score</div><h4>Rank well</h4><ul><li>Booking page on its own site</li><li>Local business, Service and Offer schema</li><li>Clinics in Stoke, Congleton and Macclesfield</li></ul><h4>Needs work</h4><ul><li>78 of 100 homepage images without alt text</li><li>Two H1s on the homepage</li></ul></div>
+      <div class="profile"><div class="pname">Lakeside Physiotherapy Clinic</div><div class="pscore">3<small>/5</small></div><div class="prating">4.6 ThreeBestRated score</div><h4>Rank well</h4><ul><li>Established since 1995, Festival Park</li><li>Accepted insurers listed</li></ul><h4>Needs work</h4><ul><li>Closed at weekends; no appointments after 7pm</li><li>Site and booking not assessed in this review</li></ul></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ SITE AUDIT ============ -->
+<div class="page" id="audit">
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Full website &amp; SEO audit</div><h2>Priority summary.</h2><p>Thirteen issues found. SEO Health Score: 53/100. One is critical and affects every patient who wants to book. Fix it first.</p></div>
+    <div class="donut-row">
+      <div class="donut-wrap"><div class="donut"></div><div class="donut-label"><div class="n">13</div><div class="t">Issues found</div></div></div>
+      <div class="legend"><div class="li"><div class="dot critical"></div><div class="lbl">Critical</div><div class="cnt">1 issue</div></div><div class="li"><div class="dot high"></div><div class="lbl">High priority</div><div class="cnt">6 issues</div></div><div class="li"><div class="dot medium"></div><div class="lbl">Medium priority</div><div class="cnt">6 issues</div></div></div>
+    </div>
+    <div style="margin-top:24px">
+      <div class="issue-row"><div class="it">No online booking: patients phone, text, email, message on social media or fill in a form</div><span class="pri critical">Critical</span></div>
+      <div class="issue-row"><div class="it">Video posts are an embed plus one or two sentences; no new post since 28 January 2025</div><span class="pri high">High</span></div>
+      <div class="issue-row"><div class="it">13.4s and 14.1s to first byte on first visits; 44 to 54 stylesheets and 24 to 30 scripts per page</div><span class="pri high">High</span></div>
+      <div class="issue-row"><div class="it">No local business, physiotherapist, service or video schema (Organization only)</div><span class="pri high">High</span></div>
+      <div class="issue-row"><div class="it">Online physio described as running on Skype, which closed in May 2025</div><span class="pri high">High</span></div>
+      <div class="issue-row"><div class="it">Homepage reviews are all 7 years old; one names the old practice, Sub-4</div><span class="pri high">High</span></div>
+      <div class="issue-row"><div class="it">HCPC registration number not shown; AACP described as the regulator</div><span class="pri high">High</span></div>
+      <div class="issue-row"><div class="it">Three H1s on the homepage; 9 pages without a meta description; thin exercise titles</div><span class="pri medium">Medium</span></div>
+      <div class="issue-row"><div class="it">Broken homepage link to /body-part/anlke-foot/ (404)</div><span class="pri medium">Medium</span></div>
+      <div class="issue-row"><div class="it">Analytics loads before cookie consent ("We'll assume you're ok with this")</div><span class="pri medium">Medium</span></div>
+      <div class="issue-row"><div class="it">Patient enquiries arrive by Gmail, personal mobile texts and social media messages</div><span class="pri medium">Medium</span></div>
+      <div class="issue-row"><div class="it">No pages for Kidsgrove, Newcastle-under-Lyme, Alsager or each clinic's location</div><span class="pri medium">Medium</span></div>
+      <div class="issue-row"><div class="it">Directory details out of date: £40 assessment on Arthritis Action, weekend hours on Bupa</div><span class="pri medium">Medium</span></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">1. Technical SEO</div><h2>Google can read it all. It just takes too long to arrive.</h2><p>Every page we crawled returned a 200, the copy is in the raw HTML, the sitemaps are valid and robots.txt lets everything in. The problems are a heavy page builder, slow first visits and no structured data about the clinic.</p></div>
+    <div class="tile-grid">
+      <div class="tile"><div class="tl">URLs in sitemaps</div><div class="tv">847</div></div>
+      <div class="tile"><div class="tl">Pages read in full</div><div class="tv">61</div></div>
+      <div class="tile"><div class="tl">First byte, first visit</div><div class="tv">13.4 to 14.1s</div></div>
+      <div class="tile"><div class="tl">First byte, cached</div><div class="tv">0.6 to 1.8s</div></div>
+      <div class="tile"><div class="tl">Stylesheets per page</div><div class="tv">44 to 54</div></div>
+      <div class="tile"><div class="tl">Scripts per page</div><div class="tv">24 to 30</div></div>
+      <div class="tile"><div class="tl">CSS and JS, homepage</div><div class="tv">315 KB</div></div>
+      <div class="tile"><div class="tl">Clinic schema</div><div class="tv">Organization only</div></div>
+    </div>
+    <div class="audit-sub">Fix</div>
+    <p style="font-size:14px;color:var(--ink-dim);max-width:720px">Rebuild on a fast, server-rendered platform that loads only what each page needs, with Physiotherapy, Person, Service and VideoObject schema generated from your CMS. Google PageSpeed lab scores were not available on the day (API limit), so speed was measured with direct requests. No llms.txt; images not served in WebP or AVIF.</p>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">2. On-page SEO</div><h2>Titles, descriptions and page-by-page findings.</h2><p>Service page titles are good: they name the treatment and Stoke-on-Trent. The gaps are on the homepage, the archives and the video pages.</p></div>
+    <div class="fa-flat">
+      <div class="fa-item"><div class="f-title">Three H1s on the homepage</div><div class="f-ev"><b>Evidence</b>"Physio", "Sports Massage" and "Acupuncture" are all H1s.</div><div class="f-rec"><b>Fix</b>One H1: "Physio and sports massage in Talke and Stoke-on-Trent".</div></div>
+      <div class="fa-item"><div class="f-title">Archive pages without descriptions</div><div class="f-ev"><b>Evidence</b>9 of 61 crawled pages, including "Knee Archives - Hawkes Physiotherapy" and "Post Types: Video".</div><div class="f-rec"><b>Fix</b>Proper titles and descriptions. Drafts in the Fix Kit.</div></div>
+      <div class="fa-item"><div class="f-title">"Click here" calls to action</div><div class="f-ev"><b>Evidence</b>"Click here to book your appointment today" opens a contact form.</div><div class="f-rec"><b>Fix</b>"Book a physio assessment, £45", booked on the spot.</div></div>
+    </div>
+    <div class="audit-sub">Page-by-page review</div>
+    <details class="acc"><summary>Homepage<span class="plus">+</span></summary><div class="acc-body">
+      <div class="fa-item"><div class="f-title">Reviews widget shows only old reviews</div><div class="f-ev"><b>Evidence</b>9 reviews, every one "7 years ago"; one mentions "Mathew at Sub-4".</div><div class="f-rec"><b>Fix</b>Latest reviews, refreshed automatically, and a review request after every session.</div></div>
+      <div class="fa-item"><div class="f-title">Broken link</div><div class="f-ev"><b>Evidence</b>/body-part/anlke-foot/ returns a 404.</div><div class="f-rec"><b>Fix</b>Point it to /body-part/ankle-foot/ today.</div></div>
+      <div class="fa-item"><div class="f-title">Claims that don't match</div><div class="f-ev"><b>Evidence</b>"Rated 5 stars on Google" beside a 4.9 widget; "well over 500 videos" against 394 exercise pages.</div><div class="f-rec"><b>Fix</b>Use exact figures, pulled live.</div></div>
+    </div></details>
+    <details class="acc"><summary>Contact &amp; opening times<span class="plus">+</span></summary><div class="acc-body">
+      <div class="fa-item"><div class="f-title">Booking explained as a phone call</div><div class="f-ev"><b>Evidence</b>"The easiest way to book an appointment is over the phone but you can just as easily book … via text, email or social media."</div><div class="f-rec"><b>Fix</b>Online booking first; phone stays for anyone who prefers it.</div></div>
+      <div class="fa-item"><div class="f-title">A Gmail address for patients</div><div class="f-ev"><b>Evidence</b>mathewhawkesphysiotherapy@gmail.com is the published email.</div><div class="f-rec"><b>Fix</b>A clinic address on your own domain, and secure messages in the patient account.</div></div>
+    </div></details>
+    <details class="acc"><summary>Physiotherapy &amp; online physio<span class="plus">+</span></summary><div class="acc-body">
+      <div class="fa-item"><div class="f-title">Skype is still the online option</div><div class="f-ev"><b>Evidence</b>"Skype and facetime are examples of this." Skype closed in May 2025.</div><div class="f-rec"><b>Fix</b>Online physio booked in the same panel, joined in the browser.</div></div>
+    </div></details>
+    <details class="acc"><summary>Blog &amp; video posts<span class="plus">+</span></summary><div class="acc-body">
+      <div class="fa-item"><div class="f-title">Video posts with almost no text</div><div class="f-ev"><b>Evidence</b>20 of 32 posts sampled are an embed plus one or two sentences; "Does a lack of sleep make you fat?" has 25 words of its own.</div><div class="f-rec"><b>Fix</b>Rebuild each from its transcript, with chapters and VideoObject schema.</div></div>
+      <div class="fa-item"><div class="f-title">The blog has stopped</div><div class="f-ev"><b>Evidence</b>Newest post 28 January 2025; new videos now go to The Mountain Biking Physio (40 videos).</div><div class="f-rec"><b>Fix</b>Every new upload drafted as a post automatically.</div></div>
+    </div></details>
+    <details class="acc"><summary>Acupuncture<span class="plus">+</span></summary><div class="acc-body">
+      <div class="fa-item"><div class="f-title">Regulator described incorrectly</div><div class="f-ev"><b>Evidence</b>"Hawkes Physiotherapy is regulated by the Acupuncture Association of Chartered Physiotherapists (AACP)."</div><div class="f-rec"><b>Fix</b>"Mathew is registered with the HCPC (number) and a member of the AACP." Worth checking with Mathew.</div></div>
+    </div></details>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">3. Trust &amp; compliance</div><h2>Worth checking before patients do.</h2><p>Trust signals, not legal advice.</p></div>
+    <div class="fa-flat">
+      <div class="fa-item"><div class="f-title">HCPC number not shown</div><div class="f-ev"><b>Evidence</b>HCPC and CSP named, with links to their home pages, but no registration number.</div><div class="f-rec"><b>Fix</b>Show Mathew's HCPC number linked to the public register.</div></div>
+      <div class="fa-item"><div class="f-title">Tracking before consent</div><div class="f-ev"><b>Evidence</b>Google Tag Manager loads on every visit; the banner says "We'll assume you're ok with this".</div><div class="f-rec"><b>Fix</b>Worth checking against UK cookie rules (PECR).</div></div>
+      <div class="fa-item"><div class="f-title">Health details by text, Gmail and DMs</div><div class="f-ev"><b>Evidence</b>Patients are invited to book "via text, email or social media".</div><div class="f-rec"><b>Fix</b>Worth checking against your data protection approach; secure messages keep it with the record.</div></div>
+      <div class="fa-item"><div class="f-title">Supplement claims</div><div class="f-ev"><b>Evidence</b>"Turmeric with Black Pepper: gives anti-inflammatory effects, without the side effects of medication."</div><div class="f-rec"><b>Fix</b>Worth checking against UK health claim rules before the new site copies it.</div></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">4. Content &amp; site structure</div><h2>More content than any clinic nearby. Not enough pointing at bookings.</h2></div>
+    <div class="fa-flat">
+      <div class="fa-item"><div class="f-title">No location or area pages</div><div class="f-ev"><b>Evidence</b>Kidsgrove, Newcastle-under-Lyme, Alsager and Biddulph have no page, though Talke sits between them.</div><div class="f-rec"><b>Fix</b>A page per clinic and area pages for the surrounding towns.</div></div>
+      <div class="fa-item"><div class="f-title">Videos and services aren't connected</div><div class="f-ev"><b>Evidence</b>Posts end with "Contact Us for More Information".</div><div class="f-rec"><b>Fix</b>Every post and exercise links to its treatment, with a Book button.</div></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">5. Accessibility</div><h2>Some visitors are being locked out without realising it.</h2></div>
+    <table class="data">
+      <thead><tr><th>Area</th><th>Issue</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Colour contrast</td><td>Body grey #7A7A7A is 4.29:1 on white; white on green badges 3.43:1.</td><td>Below the 4.5:1 minimum; the brand guide sets readable shades.</td></tr>
+        <tr><td>Heading structure</td><td>Three H1s; phone numbers marked up as H4 headings.</td><td>Screen reader users navigate by heading.</td></tr>
+        <tr><td>Clear links</td><td>"Click here", "More Info" and "Watch Video" repeat with no context.</td><td>Harder to follow for screen reader users.</td></tr>
+        <tr><td>Keyboard &amp; focus</td><td>Fly-out enquiry form and filters to check by keyboard; focus states to confirm.</td><td>If the form can't be reached, some patients can't get in touch.</td></tr>
+        <tr><td>Mobile</td><td>Click-to-call works; touch targets to confirm on a phone.</td><td>Most patients search on mobile, often in pain.</td></tr>
+      </tbody>
+    </table>
+  </div></section>
+</div>
+
+<!-- ============ ROADMAP ============ -->
+<div class="page" id="roadmap">
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Local SEO</div><h2>The fastest potential return.</h2><p>Two well-reviewed Google listings and the top directory spot in Stoke. Tighten the details and give Google proper local data.</p></div>
+    <div class="fa-flat">
+      <div class="fa-item"><div class="f-title">NAP inconsistency</div><div class="f-ev"><b>Evidence</b>Two Google listings named differently; £40 on Arthritis Action; weekend hours on Bupa; mobile written two ways.</div><div class="f-rec"><b>Fix</b>One name, address and phone per clinic everywhere; Physiotherapy schema with hours and both Google profiles; a review request after every session; area pages for Kidsgrove, Newcastle-under-Lyme and Alsager.</div></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Competitor comparison</div><h2>Hawkes Physiotherapy vs. Browns Physiotherapy.</h2></div>
+    <table class="data">
+      <thead><tr><th>Business</th><th>Crawlable?</th><th>Server response</th><th>On-page SEO</th><th>Booking</th></tr></thead>
+      <tbody>
+        <tr class="self"><td>Hawkes Physiotherapy</td><td>Yes, 2,355 words</td><td>0.7 to 1.6s homepage; up to 14.1s first visits; 28 scripts</td><td>Three H1s; Organization schema only</td><td>Phone, text, email, social or form</td></tr>
+        <tr><td>Browns Physiotherapy</td><td>Yes, 2,059 words</td><td>1.2s; 17 scripts</td><td>Two H1s; local business, Service and Offer schema</td><td>Booking page on its own site</td></tr>
+      </tbody>
+    </table>
+    <p class="chart-note">Browns lets patients book from its own pages and tells Google what it sells; you have the stronger reputation and far more content. We reviewed 15 competitors across Stoke-on-Trent, Newcastle-under-Lyme, Kidsgrove and Alsager.</p>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Recommended roadmap</div><h2>What happens, and in what order.</h2></div>
+    <div class="timeline">
+      <div class="tl-stage"><h5>Immediate · 0 to 2 weeks</h5><ul><li>Fix the broken anlke-foot link</li><li>Replace "Skype and FaceTime" in the online physio copy</li><li>Add the HCPC number; correct the AACP wording</li><li>Update Arthritis Action, Bupa and other listings</li><li>Analytics only after cookie consent</li><li>Titles and descriptions for the archives</li></ul></div>
+      <div class="tl-stage"><h5>Short term · 2 to 6 weeks</h5><ul><li>Server-rendered rebuild with the custom CMS</li><li>All 414 posts and 394 exercises moved, with redirects</li><li>Online booking, online physio and home visits</li><li>Patient accounts with exercise programmes</li><li>YouTube to blog for both channels</li><li>Clinic pages, area pages and full schema</li></ul></div>
+      <div class="tl-stage"><h5>Ongoing</h5><ul><li>Older video posts rewritten from transcripts</li><li>Review request after every session</li><li>Search Console and Core Web Vitals monthly</li><li>Rank and review tracking vs Browns and Lakeside</li></ul></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ YOUR PLATFORM (text-only) ============ -->
+<div class="page" id="platform">
+  <section><div class="wrap">
+    <div class="note-box">This emailable version shows the platform as text. The interactive booking panel, patient account and staff portal examples are in the web version of this proposal at hawkes-physiotherapy.hizmedia.com/market-research.</div>
+    <div class="sec-head"><div class="eyebrow">How the pieces connect</div><h2>From seven separate channels to one patient record.</h2></div>
+    <table class="data">
+      <thead><tr><th>Today</th><th>With the Hizmedia platform</th></tr></thead>
+      <tbody>
+        <tr><td>WordPress + Elementor site and enquiry form, managed by a third party</td><td>Fast website and custom CMS your team edits</td></tr>
+        <tr><td>Landline 01782 771861, "the easiest way to book"</td><td>Online booking at Talke and Stoke, 24 hours a day</td></tr>
+        <tr><td>Mobile 07866 195914 for calls and texts</td><td>Secure messages saved to the patient's record</td></tr>
+        <tr><td>Gmail inbox</td><td>Patient account with documents and payments</td></tr>
+        <tr><td>Social media messages</td><td>One staff inbox with an access log</td></tr>
+        <tr><td>Skype or FaceTime for online physio</td><td>Online physio by secure browser link, with reminders</td></tr>
+        <tr><td>YouTube, two channels, copied to the blog by hand</td><td>Every upload drafted as a full blog post automatically</td></tr>
+      </tbody>
+    </table>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">The patient journey</div><h2>Step by step.</h2></div>
+    <table class="data">
+      <thead><tr><th>Patient step</th><th>Today</th><th>With the platform</th></tr></thead>
+      <tbody>
+        <tr><td>Choose a time</td><td>Phone, text, email, social or a form, then wait</td><td>Live slots from Matt's and Jo's calendars</td></tr>
+        <tr><td>Online physio</td><td>Arranged by phone; Skype or FaceTime</td><td>"Online physio" in the booking panel; browser link in the account</td></tr>
+        <tr><td>Reschedule</td><td>Call or text the clinic</td><td>One click in the account</td></tr>
+        <tr><td>Home exercises</td><td>Search the 394-video library</td><td>Own programme, each exercise linked to its video, ticked off daily</td></tr>
+        <tr><td>Follow-up question</td><td>Text, Gmail or a DM</td><td>Secure message thread</td></tr>
+        <tr><td>New YouTube video</td><td>Copied by hand, usually a video and one sentence</td><td>Draft article with summary, transcript, chapters and video schema</td></tr>
+        <tr><td>Change a price or hours</td><td>Edit several Elementor pages</td><td>Change once in the CMS; every page and Google's data update</td></tr>
+      </tbody>
+    </table>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Already built and running, down the road</div><h2>The platform we built for Longton Pharmacy, adapted for physio.</h2></div>
+    <div class="fix"><ul>
+      <li>Video calls booked against each clinician's real Google Calendar availability, with Meet links, rescheduling, cancellation and reminder emails</li>
+      <li>Secure message threads attached to the patient's record, answered from the staff portal</li>
+      <li>Patient accounts with optional two-step sign-in, documents and payment history; staff sign in with a one-time code every time</li>
+      <li>An access log recording which staff member viewed or changed each patient record</li>
+      <li>Staff edit opening hours, contact details and prices themselves, without a developer</li>
+      <li>Email marketing campaigns sent from the same portal</li>
+    </ul></div>
+    <div class="scope-note">To confirm at scoping: any existing clinical notes system; how insurance-funded sessions are booked and invoiced; online or in-clinic payment; the travel area for home visits; which YouTube channels feed the blog.</div>
+  </div></section>
+</div>
+
+<!-- ============ NEXT STEPS ============ -->
+<div class="page" id="next">
+  <section class="fix"><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">The fix is one platform</div><h2>What we'd actually do.</h2></div>
+    <ul>
+      <li>Fix the broken link, the Skype copy, the HCPC number and the directory listings in the first two weeks</li>
+      <li>Rebuild hawkesphysiotherapy.co.uk server-rendered in your brand, on the same custom CMS we built for Longton Pharmacy</li>
+      <li>Add online booking for Talke, Stoke, online physio and home visits</li>
+      <li>Turn every new YouTube upload into a full blog post automatically</li>
+      <li>Give patients an account with their exercise programme, secure messages and documents</li>
+      <li>Add clinic and area pages, and full schema for the clinic, Mathew, every service and every video</li>
+      <li>Ask every patient for a Google review, and track rankings against Browns and Lakeside monthly</li>
+    </ul>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">The proposal</div><h2>One system, one price.</h2><p>One setup fee covers the build, all in. Then a monthly fee for hosting, maintenance and SEO, or pay the quarter upfront and save 10%.</p></div>
+    <div class="toggle-wrap"><div class="billing-toggle"><button class="bt active" data-mode="monthly">Monthly</button><button class="bt" data-mode="quarterly">Pay quarterly<span class="save-tag">−10%</span></button></div></div>
+    <div class="pkg-grid" id="pkg-grid" data-mode="monthly">
+      <div class="pkg-card">
+        <div class="pkg-tag">The proposal</div>
+        <div class="pkg-name">Complete Platform</div>
+        <div class="pkg-title">Website + CMS + Booking + YouTube to Blog</div>
+        <div class="pkg-desc">Your own patient platform on hawkesphysiotherapy.co.uk, built in Hawkes Physiotherapy's brand on the same custom CMS as Longton Pharmacy.</div>
+        <div class="pkg-price-row"><div class="pkg-price-label">Setup · one-time, all in</div><div class="pkg-price-value">£4,000</div></div>
+        <div class="pkg-price-row"><div class="pkg-price-label">Then, ongoing</div>
+          <div class="pkg-price-value accent mo-only">£300<small>/mo</small></div>
+          <div class="pkg-price-value accent qtr-only">£810<small>/quarter</small></div>
+          <div class="pkg-price-note mo-only">Billed monthly · 12-month minimum commitment</div>
+          <div class="pkg-price-note qtr-only">£900 value · you save £90</div>
+        </div>
+        <div class="pkg-group">Website &amp; SEO</div>
+        <ul class="pkg-check"><li>Fast, server-rendered rebuild with a custom CMS</li><li>All 414 posts and 394 exercise videos moved, with redirects</li><li>Service pages, clinic pages and area pages</li><li>Titles, headings, HCPC number and full schema</li></ul>
+        <div class="pkg-group">Patient platform</div>
+        <ul class="pkg-check"><li>Online booking for Talke, Stoke, online physio and home visits</li><li>Online physio by secure video, with reminders</li><li>Patient accounts with exercise programmes and secure messaging</li><li>Staff portal with an access log; every YouTube upload drafted as a post</li></ul>
+        <div class="pkg-group">Ongoing, every month</div>
+        <ul class="pkg-check"><li>Hosting, backups, security and maintenance</li><li>SEO, review requests and rank tracking vs Browns and Lakeside</li><li>YouTube to blog running for both channels</li><li>Updates and changes as you need them, with support</li></ul>
+        <div class="pkg-btn"><a href="https://portal.hizmedia.com/call/VvhWSrXzpiXV">Accept the proposal</a></div>
+      </div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Before you decide</div><h2>FAQs</h2></div>
+    <details class="acc"><summary>Why is there a 12-month minimum on the ongoing plan?<span class="plus">+</span></summary><div class="acc-body"><p>Hosting, local SEO, reviews and content build up over months. The £4,000 setup fee is a one-time cost with no lock-in of its own.</p></div></details>
+    <details class="acc"><summary>What if we need changes later?<span class="plus">+</span></summary><div class="acc-body"><p>Prices, hours, services and pages are yours to edit in the CMS, and the monthly fee covers maintenance, SEO and the updates you ask us for.</p></div></details>
+    <details class="acc"><summary>What happens to our videos, posts and Google rankings?<span class="plus">+</span></summary><div class="acc-body"><p>Everything moves across, at the same addresses or with permanent redirects. Your YouTube channels stay exactly as they are.</p></div></details>
+    <details class="acc"><summary>Can patients still phone to book?<span class="plus">+</span></summary><div class="acc-body"><p>Yes. Phone bookings go into the same diary, so online and phone bookings never clash.</p></div></details>
+    <details class="acc"><summary>How long does it actually take?<span class="plus">+</span></summary><div class="acc-body"><p>Quick fixes in the first two weeks; the rebuild, booking, online physio and YouTube to blog in the following weeks; content and reviews ongoing.</p></div></details>
+    <details class="acc"><summary>What happens right after we say yes?<span class="plus">+</span></summary><div class="acc-body"><p>We confirm scope and billing, then start on the quick fixes while the build is in progress. This audit is the discovery.</p></div></details>
+  </div></section>
+  <div class="cta"><div class="wrap">
+    <div class="flourish">Ready to get going?</div>
+    <h2>Let's get you back in the game online.</h2>
+    <a class="btn" href="https://portal.hizmedia.com/call/VvhWSrXzpiXV">Book a call to accept</a>
+    <footer class="meta">Methodology: we read all 847 URLs in hawkesphysiotherapy.co.uk's sitemaps and crawled 61 pages in full (December 2026), reading the raw HTML as Google receives it. Server response was timed with direct requests (Google PageSpeed was unavailable on the day). YouTube figures come from the public channel feeds. Review figures for Hawkes Physiotherapy come from your homepage widget and directory snapshots of your Google listings; live Google ratings were not confirmed. We reviewed 15 competitors across Stoke-on-Trent, Newcastle-under-Lyme, Kidsgrove and Alsager. Search positions are a one-time snapshot. The SEO Health Score of 53/100 is Hizmedia's own weighting (content 23%, technical 22%, on-page 20%, schema, performance and AI readiness 10% each, images 5%), not a Google metric. The missing booking system and the YouTube to blog idea came from the Hizmedia team and were confirmed on the live site. Platform features described are those running on the Longton Pharmacy platform built by Hizmedia.</footer>
+  </div></div>
+</div>
+
+<!-- ============ EXECUTIVE SUMMARY ============ -->
+<div class="page" id="summary">
+  <div class="hz-header"><div class="wrap">
+    <div class="hz-brand-row"><img src="https://hawkes-physiotherapy.hizmedia.com/hizmedia-assets/hizmedia-logo.png" alt="Hizmedia" style="filter:brightness(0) invert(1)"><span class="x">×</span><span class="logo-chip" style="background:#fff;border-radius:12px;padding:6px 10px"><img src="https://hawkes-physiotherapy.hizmedia.com/hawkes/logo.png" alt="Hawkes Physiotherapy" style="height:28px"></span></div>
+    <div class="hz-doc-tag">Executive Summary · Hawkes Physiotherapy · Dec 2026</div>
+  </div></div>
+  <section><div class="wrap">
+    <div class="eyebrow">The short version</div>
+    <div class="sec-head"><h2>Top-rated in Stoke. Now make booking as easy as the treatment.</h2><p>Hawkes Physiotherapy is listed first among Stoke physios and has a YouTube library most clinics would envy, but patients still phone or fill in a form to book, new videos no longer reach the website, and some pages take 14 seconds to start loading.</p></div>
+    <div class="stat-bar">
+      <div class="stat"><div class="num">847</div><div class="label">URLs in your sitemap</div><div class="foot">61 pages read in full</div></div>
+      <div class="stat"><div class="num">394</div><div class="label">Exercise videos</div><div class="foot">Your biggest asset online</div></div>
+      <div class="stat"><div class="num">0</div><div class="label">Ways to book online</div><div class="foot">Phone, text, email, social or a form</div></div>
+      <div class="stat"><div class="num">14s</div><div class="label">Slowest first load</div><div class="foot">Google's guide is under 0.8s</div></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Four findings</div><h2>What is actually holding the clinic back.</h2></div>
+    <div class="findings">
+      <div class="finding"><div class="who">Patient journey</div><h3>No way to book online.</h3><p>Every booking starts with a call, text, email, social message or form, and online physio is still described as Skype or FaceTime.</p></div>
+      <div class="finding"><div class="who">YouTube &amp; content</div><h3>Your videos aren't working for the site.</h3><p>20 of 32 posts sampled are a video and one or two sentences, with no video schema, and nothing posted since January 2025.</p></div>
+      <div class="finding"><div class="who">Technical SEO</div><h3>Slow, and invisible as a local clinic.</h3><p>Up to 14.1 seconds before some pages load, 44 to 54 stylesheets per page, and no schema telling Google you're a physio clinic.</p></div>
+      <div class="finding"><div class="who">Reputation</div><h3>Great reviews, shown seven years late.</h3><p>First on ThreeBestRated in Stoke, yet the homepage shows only seven-year-old reviews and no HCPC number.</p></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="sec-head"><div class="eyebrow">The path</div><h2>Three stages, in order.</h2></div>
+    <div class="path">
+      <div class="path-step"><div class="no">01 · 0 TO 2 WEEKS</div><h5>Quick fixes</h5><p>Broken link, Skype wording, HCPC number, directory listings and cookie consent.</p></div>
+      <div class="path-step"><div class="no">02 · 2 TO 6 WEEKS</div><h5>One platform</h5><p>Rebuild on a custom CMS with online booking, online physio, patient accounts and YouTube to blog.</p></div>
+      <div class="path-step"><div class="no">03 · ONGOING</div><h5>Win the local searches</h5><p>Reviews after every session, older posts rewritten from transcripts, rankings tracked against Browns and Lakeside.</p></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="hz-feature">
+      <div class="flourish">Let's make it official.</div>
+      <h3>The proposal: the Complete Platform.</h3>
+      <p>A fast rebuild in Hawkes Physiotherapy's own brand on a custom CMS, with online booking, online physio, patient accounts and every YouTube upload turned into a blog post. Hosting, maintenance, SEO and updates included every month.</p>
+      <div class="hz-price-row"><div><div class="hz-price-tag">Setup, one time, all in</div><div class="hz-price">£4,000</div></div><div><div class="hz-price-tag">Then, ongoing</div><div class="hz-price">£300<small>/mo</small></div></div></div>
+    </div>
+    <p class="hz-foot">Methodology: findings drawn from the 847 URLs in hawkesphysiotherapy.co.uk's sitemaps and a full crawl of 61 pages, direct server timing, the public feeds of both YouTube channels, directory review data for Hawkes Physiotherapy and 15 competitors, and web searches for physio and sports massage terms (December 2026). The SEO Health Score of 53/100 is Hizmedia's own weighting, not a Google metric, and search positions are a one-time snapshot. Live Google ratings were not confirmed. Prepared by Hizmedia for Mathew Hawkes, Hawkes Physiotherapy. © 2026 Hizmedia. Findings based on live data pulled December 2026.</p>
+  </div></section>
+</div>
+
+<!-- Hizmedia note + Book a call -->
+<div style="position:fixed;right:16px;bottom:16px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:calc(100vw - 32px);font-family:Inter,Arial,sans-serif">
+  <div id="hz-note" role="note" style="position:relative;width:290px;max-width:100%;border:1px solid rgba(14,124,134,0.3);background:#f8f4ee;color:#1d2727;padding:14px 34px 14px 16px;box-shadow:0 18px 40px -18px rgba(29,39,39,0.45)">
+    <button type="button" aria-label="Minimise this note" onclick="document.getElementById('hz-note').style.display='none'" style="position:absolute;right:6px;top:6px;width:24px;height:24px;border:none;background:transparent;cursor:pointer;color:rgba(29,39,39,0.6);font-size:16px;line-height:1">×</button>
+    <div style="font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#0e7c86">A note from Hizmedia</div>
+    <div style="margin-top:6px;font-size:13px;line-height:1.5">Layout and design can be adjusted to your liking. Everything here is a working starting point.</div>
+  </div>
+  <a href="https://portal.hizmedia.com/call/VvhWSrXzpiXV" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0e7c86;color:#fff;font-weight:700;font-size:14px;padding:12px 20px;text-decoration:none;box-shadow:0 14px 30px -12px rgba(14,124,134,0.7)">Book a call</a>
+</div>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
+      document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      window.scrollTo(0,0);
+    });
+  });
+  document.querySelectorAll('.bt').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.bt').forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      document.getElementById('pkg-grid').setAttribute('data-mode',b.dataset.mode);
+    });
+  });
+</script>
+</body>
+</html>
